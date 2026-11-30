@@ -10,8 +10,6 @@ Our [A2 use case](../A2/README.md) defined a room-by-room ventilation check for 
 
 ### Feedback on our A3 tutorial
 
-[Summarise one thing peers found useful and one point they wanted clarified or improved. Include a specific comment from the tutorial review or Show & Tell.]
-
 Our peers found the CSV import that adds the room data to the model useful from A3, and also the summary from the export where one can see which rooms that are missing input data. As one peer put it during show and tell, the main point they wanted improved was the explanation of the code. They suggested that we explain the details of the scripts more in depth, instead of moving quickly to how we would use the output. In our presentation we focused on the result, a CSV overview of temperature, occupancy and supply airflow per room, and spent less time on how the scripts find and match that data in the IFC model. This made the tool harder to follow for people who had not seen the code before.
 
 How the group responded
