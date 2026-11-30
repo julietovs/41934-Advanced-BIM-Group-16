@@ -26,10 +26,9 @@ We could use OpenBIM to review the information available in an IFC model before 
 
 Developing the tutorial helped us identify a question that could be relevant to a future thesis: *How reliably can room-level information from an IFC model be reused as input for building performance simulation?* Writing the tutorial made us think about what happens at each step, especially how the data is matched to the correct room and how the user can verify the import. A thesis could investigate which inputs can be transferred reliably across different IFC models and where manual checks are still needed.
 
-We appreciated the freedom to choose a use case because it allowed us to work with ventilation and indoor climate. An example early in the course showing how to scope a use case would have made it easier to get started. We began with a room-by-room airflow check and narrowed the project once we saw that getting the necessary data into the IFC model was already a task worth addressing.
+At the beginning of the course, we found it difficult to choose a use case because we had limited experience with OpenBIM and were unsure what we could realistically implement. At the same time, we appreciated being able to work with ventilation and indoor climate. We started with a room-by-room airflow check and narrowed the scope when we realised that getting the required data into the IFC model was a substantial task in itself. Working through that decision helped us become more confident in defining a problem and breaking it down into steps we could implement.
 
-We would keep Bonsai, IfcOpenShell, and GitHub as core tools because they supported the work we did in A3 and A4. For our Analyst workflow, we would make Speckle optional and spend more time practising with IfcOpenShell, particularly debugging scripts and testing them on a second IFC model.
-
+We would keep Bonsai, IfcOpenShell, and GitHub as core tools because we used them throughout A3 and A4. For the Analyst track, we would make Speckle optional and spend more time practising with IfcOpenShell, especially debugging scripts and testing them on a second IFC model.
 
 
 ## Group reflection on the assignments
