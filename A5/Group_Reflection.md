@@ -6,7 +6,33 @@
 
 Our [A2 use case](../A2/README.md) defined a room-by-room ventilation check for Building #2601. The [A3 tutorial](../A3/README.md) shows how to import room-level indoor climate data into IFC and verify that the values were saved. The [A4 tool](../A4/README.md) uses room data to compare the design supply airflow with the airflow criterion selected in A2.
 
-## Group reflection
+## Group reflection on the course
+
+### Our development during the course
+
+As a group, we started closest to the **Modeller** level. We were familiar with working with building models and had limited experience using Python to inspect and edit IFC data.
+
+By the end of the course, we would place ourselves at **OpenBIM Analyst Level 2**. In A3 and A4, we used Python and IfcOpenShell in Blender/Bonsai to export room properties, import indoor climate data from a CSV file into the corresponding `IfcSpace` entities, and verify that the values were stored in the updated IFC model. Mapping the workflow in BPMN also gave us experience with a BIM Manager task: documenting how information moves between tools and where it needs to be checked.
+
+### What we still need to learn
+
+We would like to become more confident in writing and debugging Python scripts for IFC models. In our tutorial, we matched each CSV record to an `IfcSpace` using the room number. A next step would be to test the workflow on other IFC models and learn how to handle room identifiers that are missing, duplicated, or inconsistent between files. We would also like to explore how IDS can help us check whether a model contains the properties needed for a particular analysis.
+
+### How we might use OpenBIM in the future
+
+We could use OpenBIM to review the information available in an IFC model before starting a ventilation or building performance analysis. For example, we could extract room-level data such as design occupancy and supply airflow, then identify which values need to be confirmed before using them as simulation inputs.
+
+### Our process of developing the tutorial
+
+Developing the tutorial helped us identify a question that could be relevant to a future thesis: *How reliably can room-level information from an IFC model be reused as input for building performance simulation?* Writing the tutorial made us think about what happens at each step, especially how the data is matched to the correct room and how the user can verify the import. A thesis could investigate which inputs can be transferred reliably across different IFC models and where manual checks are still needed.
+
+We appreciated the freedom to choose a use case because it allowed us to work with ventilation and indoor climate. An example early in the course showing how to scope a use case would have made it easier to get started. We began with a room-by-room airflow check and narrowed the project once we saw that getting the necessary data into the IFC model was already a task worth addressing.
+
+We would keep Bonsai, IfcOpenShell, and GitHub as core tools because they supported the work we did in A3 and A4. For our Analyst workflow, we would make Speckle optional and spend more time practising with IfcOpenShell, particularly debugging scripts and testing them on a second IFC model.
+
+
+
+## Group reflection on the assignments
 
 ### Feedback on our A3 tutorial
 
