@@ -18,14 +18,11 @@ We agreed with the feedback, since the tool is only useful to others if they can
 
 ### Did the A4 tool address our use case?
 
-Our use case was to check whether the design supply airflow for offices and meeting rooms in Building #2601 meets the selected airflow criterion. The A4 tool calculates the required airflow from floor area and design occupancy, compares it with the design supply airflow and reports the result for each selected room. It also flags rooms with missing or invalid inputs.
+Yes, within the scope we defined. Our use case was to check whether the design supply airflow for offices and meeting rooms in Building #2601 meets the selected airflow criterion. The A4 tool calculates the required airflow for each selected room from its floor area and design occupancy, compares it with the design supply airflow, and reports whether the room passes or fails. Rooms with missing or invalid inputs are flagged separately instead of being given a guessed value, so a missing value is never mistaken for a passing room.
 
-We tested the calculation and reporting on a synthetic IFC model. [If you have since run the tool on the Building #2601 model, add one concrete result and mention any limitations in the available room data.]
+We tested the calculation and reporting on a synthetic IFC model, where we could check each result by hand. The tool therefore shows that the check works, but its usefulness on the real building depends on how complete the room data in that model is.
+[If you have since run the tool on the Building #2601 model, add one concrete result and mention any limitations in the available room data.]
 
 ### Advanced Building Design stage
 
-We consider the tool most useful in **Stage C – Detailed Design**. By this stage, floor area, design occupancy and proposed supply airflow can be compared for each room. Designers can use the results to investigate shortfalls or missing inputs while the ventilation design can still be revised.
-
-(As a group) summary of the feedback you received on your tutorial
-did the tool address the use case you identified?
-What stage does the tool you created work in Advanced Building Design? ( Stage A, B, C and/ or D).
+We consider the tool most useful in **Stage C – Detailed Design**. By this stage, the floor area, design occupancy and proposed supply airflow can be compared for each room. Designers can use the results to investigate shortfalls or missing inputs while the ventilation design can still be revised. The tool is less useful in earlier stages, because the room data does not yet exist, and in later stages, because changes are then more costly.
