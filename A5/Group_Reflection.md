@@ -24,4 +24,6 @@ We tested the calculation and reporting on a synthetic IFC model. [If you have s
 
 We consider the tool most useful in **Stage C – Detailed Design**. By this stage, floor area, design occupancy and proposed supply airflow can be compared for each room. Designers can use the results to investigate shortfalls or missing inputs while the ventilation design can still be revised.
 
-
+(As a group) summary of the feedback you received on your tutorial
+did the tool address the use case you identified?
+What stage does the tool you created work in Advanced Building Design? ( Stage A, B, C and/ or D).
