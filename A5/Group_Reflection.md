@@ -10,9 +10,9 @@ Our [A2 use case](../A2/README.md) defined a room-by-room ventilation check for 
 
 ### Our development during the course
 
-As a group, we started closest to the **Modeller** level. We were familiar with working with building models and had limited experience using Python to inspect and edit IFC data.
+At the beginning of the course, we would place ourselves closest to the **Modeller** level. We were familiar with working with building models and had limited experience extracting, editing and verifying IFC data.
 
-By the end of the course, we would place ourselves at **OpenBIM Analyst Level 2**. In A3 and A4, we used Python and IfcOpenShell in Blender/Bonsai to export room properties, import indoor climate data from a CSV file into the corresponding `IfcSpace` entities, and verify that the values were stored in the updated IFC model. Mapping the workflow in BPMN also gave us experience with a BIM Manager task: documenting how information moves between tools and where it needs to be checked.
+By the end of the course, we would place ourselves at the **early BIM Manager level** in the figure. We developed OpenBIM Analyst skills by using Python and IfcOpenShell to work with room-level indoor climate data. We also defined which information the ventilation analysis needed, mapped how it moved from a CSV file into the IFC model using BPMN, and documented how another user could verify the import. This gave us practical experience managing the flow and quality of information within a defined OpenBIM workflow.
 
 ### What we still need to learn
 
