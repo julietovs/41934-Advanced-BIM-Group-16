@@ -1,0 +1,21 @@
+{
+  "room_count": 2,
+  "rooms": [
+    {
+      "global_id": "2VcC10kq54NukHp3Yz6W2_",
+      "room_number": "113",
+      "room_name": "Example room",
+      "temperature": 22.0,
+      "occupancy": 0.0,
+      "supply_airflow": 30.0
+    },
+    {
+      "global_id": "2iWo5G4lfD8OCR7dnbDBMo",
+      "room_number": "114",
+      "room_name": "",
+      "temperature": null,
+      "occupancy": null,
+      "supply_airflow": null
+    }
+  ]
+}
