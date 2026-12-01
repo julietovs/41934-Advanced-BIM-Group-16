@@ -1,6 +1,6 @@
 ## Individual reflection – Julie Søfting Tovslid
 
-**Group 16 · Indoor Climate · Analyst**
+**Group 16 · Indoor Climate**
 
 
 ### Am I likely to use OpenBIM tools in my thesis?
