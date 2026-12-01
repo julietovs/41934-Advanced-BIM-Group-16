@@ -14,6 +14,8 @@ Source for the criterion: Building #2601, Part D – MEP report, Section 5.1, Ta
 
 The workflow has two parts. The Blender/Bonsai scripts inspect, add and verify room data where needed. The Python runner reads the saved IFC and reports available temperature, occupancy and supply airflow for each `IfcSpace`. Missing values appear as `null`. Values are reported as stored in the IFC, so check the source units before using them in a calculation.
 
+The A4 tool supports the data preparation step of the A2 ventilation use case. Completing the airflow assessment would also require verified floor areas, consistent units and a comparison between the required and design supply airflow.
+
 ### Run the A4 analysis
 
 From the repository root, install the dependency and run the tool with your local IFC.
