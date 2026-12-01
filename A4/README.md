@@ -73,7 +73,10 @@ See the [A3 Teach section](../A3/) and the [video walkthrough](https://youtu.be/
 
 ## Information Delivery Specification (IDS)
 
-An IDS is a machine-readable checklist for the information an IFC model should contain. An optional room data IDS can check whether a selected room has the properties imported by Code 2 in `Custom_RoomClimateData`.
+An IDS is a machine-readable checklist for the information an IFC model
+should contain. Our [room climate IDS](ids/room_climate_requirements.ids)
+checks whether the selected room has the properties imported by Code 2
+in `Custom_RoomClimateData`.
 
 | Code 2 CSV column | IFC property checked by the IDS |
 | --- | --- |
@@ -81,11 +84,17 @@ An IDS is a machine-readable checklist for the information an IFC model should c
 | `occupancy` | `DesignOccupancy` |
 | `supply_airflow_ls` | `DesignSupplyAirflow_Ls` |
 
-1. Open the IFC written to `IFC_OUT` and the IDS in an IDS checker such as IfcTester.
-2. For example, set the IDS to select room `113` by its `IfcSpace.Name`, matching the `room_number` column used by Code 2. Require all three properties for this room because its row in the A3 example CSV contains all three values.
-3. For another room, change the applicability value for `Name` in the IDS to its exact room number. Add a specification for each additional room you want to validate. If a CSV field was intentionally left blank, omit its property requirement for that room.
+The example selects room `113` by its `IfcSpace.Name`, matching the
+`room_number` column used by Code 2. It requires all three properties
+because the A3 example CSV provides all three values for this room.
 
-To verify the imported numbers, compare the CSV values with the room properties in Bonsai. Code 1 provides an additional export for review.
+After running Code 2, validate the IFC saved to `IFC_OUT` with IfcTester.
+From the repository root, run:
+
+```powershell
+python -m ifctester "path/to/updated_model.ifc" A4/ids/room_climate_requirements.ids
+```
+
 
 ## Advanced Building Design
 
