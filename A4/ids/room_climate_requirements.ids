@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ids xmlns="http://standards.buildingsmart.org/IDS"
+     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+     xsi:schemaLocation="http://standards.buildingsmart.org/IDS http://standards.buildingsmart.org/IDS/1.0/ids.xsd">
+  <info>
+    <title>Group 16 – Room climate information requirements</title>
+  </info>
+  <specifications>
+    <specification name="Room 113 – Imported indoor climate data" ifcVersion="IFC2X3 IFC4 IFC4X3_ADD2">
+      <applicability minOccurs="1" maxOccurs="unbounded">
+        <entity>
+          <name><simpleValue>IFCSPACE</simpleValue></name>
+        </entity>
+        <attribute>
+          <name><simpleValue>Name</simpleValue></name>
+          <value><simpleValue>113</simpleValue></value>
+        </attribute>
+      </applicability>
+      <requirements>
+        <property cardinality="required">
+          <propertySet><simpleValue>Custom_RoomClimateData</simpleValue></propertySet>
+          <baseName><simpleValue>DesignTemperature_C</simpleValue></baseName>
+        </property>
+        <property cardinality="required">
+          <propertySet><simpleValue>Custom_RoomClimateData</simpleValue></propertySet>
+          <baseName><simpleValue>DesignOccupancy</simpleValue></baseName>
+        </property>
+        <property cardinality="required">
+          <propertySet><simpleValue>Custom_RoomClimateData</simpleValue></propertySet>
+          <baseName><simpleValue>DesignSupplyAirflow_Ls</simpleValue></baseName>
+        </property>
+      </requirements>
+    </specification>
+  </specifications>
+</ids>
