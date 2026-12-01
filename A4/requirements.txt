@@ -1,3 +1,5 @@
-# Opens the IFC model and reads its rooms (IfcSpace) and their properties. 
-# This package was already included in the course template.
+# Reads IFC models and room properties in the A4 runner.
 ifcopenshell==0.9.0.post1
+
+# Validates the updated IFC against the room climate IDS.
+ifctester==0.9.0
