@@ -4,7 +4,7 @@
 **Role:** Analyst  
 **Case study:** Building #2601
 
-Our [A2 use case](../A2/README.md) defined a room-by-room ventilation check for Building #2601. The [A3 tutorial](../A3/README.md) shows how to import room-level indoor climate data into IFC and verify that the values were saved. The [A4 tool](../A4/README.md) uses room data to compare the design supply airflow with the airflow criterion selected in A2.
+Our [A2 use case](../A2/README.md) defined a room-by-room ventilation check for Building #2601. The [A3 tutorial](../A3/README.md) shows how to inspect room properties, import indoor climate data from a CSV file into an IFC model, and verify that the values were saved. The [A4 tool](../A4/README.md) makes that workflow reusable.
 
 ## Group reflection on the course
 
