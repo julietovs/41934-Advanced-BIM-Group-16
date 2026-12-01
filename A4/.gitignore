@@ -2,5 +2,5 @@
 __pycache__/
 *.ifc
 *.ifczip
-room_inputs.csv
-ventilation_check/results/
+indoor_climate/results/run-*/
+!indoor_climate/results/run-example/
