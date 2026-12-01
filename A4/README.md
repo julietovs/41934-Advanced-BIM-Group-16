@@ -92,7 +92,7 @@ After running Code 2, validate the IFC saved to `IFC_OUT` with IfcTester.
 From the repository root, run:
 
 ```powershell
-python -m ifctester "path/to/updated_model.ifc" A4/ids/room_climate_requirements.ids
+python -m ifctester A4/ids/room_climate_requirements.ids "path/to/updated_model.ifc"
 ```
 
 
